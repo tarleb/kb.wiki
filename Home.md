@@ -1,3 +1,3 @@
 Welcome to the kb wiki!
 
-[[https://pandoc.org|title]]
+[[title|https://pandoc.org]]
