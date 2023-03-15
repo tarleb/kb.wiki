@@ -1,3 +1,5 @@
 Welcome to the kb wiki!
 
-[[title *hi* asdf|https://pandoc.org]]
+[[title|https://pandoc.org]]
+
+[[Home]]
